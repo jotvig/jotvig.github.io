@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sarbjot Singh · Technical product manager, AI and data products</title>
+    <meta
+      name="description"
+      content="Sarbjot Singh: technical product manager for AI and data products in ad tech, from discovery to launch and adoption. Interactive, simulation-only demos included."
+    />
+    <meta property="og:title" content="Sarbjot Singh · Technical product manager, AI and data products" />
+    <meta
+      property="og:description"
+      content="AI and data products in ad tech, planned, shipped and adopted. Try the identity-resolution lab and the synthetic audience panel."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="copyright" content="© Sarbjot Singh. All rights reserved." />
+    <meta name="robots" content="index, follow, noai, noimageai" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Apply a saved light/dark choice before first paint; otherwise follow the device.
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600&family=Geist+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

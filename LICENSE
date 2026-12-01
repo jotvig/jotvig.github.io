@@ -1,0 +1,14 @@
+Copyright (c) 2026 Sarbjot Singh. All rights reserved.
+
+This repository contains the source code, design, text, illustrations and
+animations of Sarbjot Singh's personal portfolio website.
+
+No licence is granted. You may view this code on GitHub, as GitHub's terms
+allow, but you may not copy, modify, distribute, republish, sublicense, sell,
+or use any part of it (including its design, labs, animations or text) in
+any other project, product or service, or to train AI models, without prior
+written permission from the copyright holder.
+
+Third-party packages listed in package.json keep their own licences.
+
+For permission, contact sarbjotvig@gmail.com.
